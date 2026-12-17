@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 286 98" width="286" height="98" role="img" aria-label="SQL">
+    <rect x="1" y="1" width="284" height="96" rx="13" fill="#18162b" stroke="#726681" stroke-width="2"/>
+    <path d="M1 75H285" stroke="#403751"/><path d="M14 96H75" stroke="#e1b7fa" stroke-width="3"/>
+    <rect x="15" y="16" width="44" height="44" rx="8" fill="#e1b7fa"/>
+    <text x="37" y="44" font-family="monospace" font-size="17" font-weight="bold" text-anchor="middle" fill="#18162b">DB</text>
+    <text x="72" y="47" font-family="sans-serif" font-size="26" font-weight="bold" fill="#faf1f5">SQL</text>
+    <text x="18" y="89" font-family="monospace" font-size="10" letter-spacing="3" fill="#c2afcb">LANGUAGE / 04</text>
+    <circle cx="263" cy="87" r="3" fill="#e1b7fa"/>
+    </svg>
